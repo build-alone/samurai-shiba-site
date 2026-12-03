@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samurai Shiba Stories</title>
+<meta name="description" content="Every Samurai Shiba story America loved, in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a private library for fans; quiet, warm, made with care
+   IDEA the book's own cover: an Iowa dawn. Night-blue room, cream paper, gold lettering; each story is a numbered letter
+   PICTURE the felt map framed like a painting, the real book cover beside the title, then a wall of numbered dawns
+   COLOUR night #0d1630, panel #152144, cream #f4ead6, gold #e2b866, sunrise #f08a4b
+   TYPE Cormorant Garamond (the cover's voice) + EB Garamond for reading + Inter for small labels
+   LAYOUT framed banner; title left with book cover right; tabs; letters. Phone: banner, title, book row, letters */
+:root{color-scheme:dark;--bg:#0d1630;--pan:#152144;--pan2:#1b2a55;--cream:#f4ead6;--ink:#1c2233;--soft:#a9b4d0;--gold:#e2b866;--sun:#f08a4b;--hair:rgba(226,184,102,.32)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font:400 16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.06;letter-spacing:-.005em;text-wrap:balance;margin:0}
+button,select,input{font:inherit;color:inherit}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--gold)}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:max(4vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:6px;border:1px solid var(--gold);background:transparent;color:var(--gold);font-weight:600;cursor:pointer;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.btn:hover{background:rgba(226,184,102,.12)}
+.btn.gold{background:var(--gold);color:#1a1405}.btn.gold:hover{background:#efcb84}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+.rule{display:flex;align-items:center;gap:14px;color:var(--gold);justify-content:center}
+.rule::before,.rule::after{content:"";height:1px;width:min(18vw,120px);background:var(--hair)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(13,22,48,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.top .wrap{display:flex;align-items:center;gap:6px 22px;padding-block:9px}
+.brand{font:700 24px/1 "Cormorant Garamond",Georgia,serif;text-decoration:none;color:var(--cream);display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand img{width:38px;height:38px;border-radius:50%;box-shadow:0 0 0 1px var(--gold)}
+.top a.l{color:var(--cream);text-decoration:none;font-weight:500;font-size:15px;padding:10px 2px}
+.top a.l:hover{color:var(--gold)}
+.top .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:640px){.top a.l{display:none}.brand{font-size:21px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="icon.jpg" alt="" width="38" height="38"><span>Samurai Shiba</span></a>
+  <a class="l" href="#stories">Stories</a>
+  <a class="l" href="https://ko-fi.com/samuraishiba">Coffee</a>
+  <a class="l" href="https://x.com/SamuraiShibaJP">Follow on X</a>
+  <a class="btn gold" href="#book">The Book</a>
+</div></header>
+
+<style>
+.frame{margin-top:22px;position:relative;border-radius:10px;padding:6px;background:linear-gradient(135deg,#f3d595,#a67c2e 40%,#f3d595 70%,#8f6a22);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.frame img.ban{width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;border-radius:5px}
+.frame .av{position:absolute;left:28px;bottom:-46px;width:112px;height:112px;border-radius:50%;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--gold)}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:74px 0 8px}
+.hero .hi{color:var(--gold);font:italic 500 21px "Cormorant Garamond",Georgia,serif;margin:0 0 10px}
+.hero h1{font-size:clamp(38px,5.4vw,64px)}
+.hero p.sub{font:400 20px/1.5 "EB Garamond",Georgia,serif;color:var(--soft);margin:16px 0 0;max-width:52ch}
+.nums{display:flex;gap:10px 34px;flex-wrap:wrap;margin:22px 0 0}
+.nums div b{display:block;font:700 34px/1 "Cormorant Garamond",Georgia,serif;color:var(--gold);white-space:nowrap}
+.nums div span{font-size:13px;color:var(--soft)}
+.go{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.bk{display:grid;justify-items:center;gap:14px;text-decoration:none;color:var(--cream);text-align:center}
+.bk img{width:min(100%,250px);border-radius:3px 8px 8px 3px;box-shadow:0 26px 50px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.08);transform:rotate(2.5deg);transition:transform .3s}
+.bk:hover img{transform:rotate(0) translateY(-6px)}
+.bk b{font:700 22px/1.1 "Cormorant Garamond",Georgia,serif}
+.bk span{color:var(--gold);font-weight:600;font-size:15px}
+.iowa{display:flex;gap:8px 16px;align-items:center;justify-content:center;flex-wrap:wrap;margin:34px auto 0;border-block:1px solid var(--hair);padding:14px 10px;cursor:pointer;width:100%;background:none;border-inline:0;font:400 19px "EB Garamond",Georgia,serif;color:var(--cream)}
+.iowa em{font:600 13px Inter,sans-serif;color:#1a1405;background:var(--gold);border-radius:99px;padding:4px 12px;white-space:nowrap}
+.iowa u{color:var(--gold);text-underline-offset:3px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding-top:60px}.frame .av{width:84px;height:84px;left:16px;bottom:-36px}.bk{grid-template-columns:96px minmax(0,1fr);justify-items:start;text-align:left;align-items:center;border:1px solid var(--hair);border-radius:8px;padding:14px;background:var(--pan)}.bk img{grid-row:span 2;width:96px}.bk b{align-self:end}.bk span{align-self:start}}
+</style>
+<div class="wrap" id="top">
+  <div class="frame">
+    <img class="ban" src="banner.jpg" alt="A felt map of America with cherry blossoms, a red pickup truck, a barn, and the flags of America and Japan" width="1500" height="500">
+    <img class="av" src="icon.jpg" alt="Samurai Shiba, a waving Shiba Inu in samurai armor" width="112" height="112">
+  </div>
+  <div class="hero">
+    <div>
+      <p class="hi">Welcome in. You found the library.</p>
+      <h1>Every story America loved, in one place.</h1>
+      <p class="sub">Letters to America from a Japanese man who loves you. Read them all here, free, without scrolling back through X.</p>
+      <div class="nums"><div><b>28.8M</b><span>views on X</span></div><div><b>746K</b><span>likes</span></div><div><b id="nS">293</b><span>letters in the library</span></div></div>
+      <div class="go"><a class="btn gold" href="#stories">Start reading</a><button class="btn" id="surprise" type="button">Pick one for me</button></div>
+    </div>
+    <a class="bk" href="#book"><img src="book.jpg" alt="Book cover: Tell the Corn to Wait, by Samurai Shiba. A frosted Iowa cornfield at sunrise with a green cap on a fence post." width="640" height="959"><b>Tell the Corn to Wait</b><span>The book · from $4.99 →</span></a>
+  </div>
+  <button class="iowa" id="iowa" type="button" hidden><em id="iowaN"></em><span>On December 18, I fly to Iowa for the first time. <u>Read why</u></span></button>
+</div>
+
+<style>
+.ctl{padding-top:44px}
+.ctl h2{text-align:center;font-size:clamp(32px,4vw,44px)}
+.seg{display:flex;gap:4px 26px;justify-content:center;flex-wrap:wrap;margin-top:18px;border-bottom:1px solid var(--hair)}
+.seg button{min-height:46px;padding:0 4px;border:0;border-bottom:2px solid transparent;background:none;font-weight:500;color:var(--soft);cursor:pointer;white-space:nowrap;margin-bottom:-1px}
+.seg button:hover{color:var(--cream)}
+.seg button[aria-pressed=true]{color:var(--gold);border-color:var(--gold);font-weight:600}
+.flt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:780px;margin:18px auto 0}
+.flt select,.flt input{width:100%;min-height:46px;border:1px solid var(--hair);border-radius:6px;padding:0 14px;background:var(--pan);font-size:16px;color:var(--cream)}
+.flt input::placeholder{color:var(--soft)}
+.flt .on{border-color:var(--gold);background:var(--pan2)}
+.status{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;min-height:30px;margin:16px 0 22px;color:var(--soft);font:400 18px "EB Garamond",Georgia,serif}
+.status b{color:var(--gold)}
+.status button{border:0;background:none;color:var(--gold);cursor:pointer;text-decoration:underline;padding:6px;font:inherit}
+@media(max-width:640px){.seg{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.seg button{flex:none}.flt{grid-template-columns:repeat(2,minmax(0,1fr))}.flt input{grid-column:1/-1}}
+</style>
+<main id="stories"><div class="wrap ctl">
+  <h2>The Letters</h2>
+  <div class="seg" id="seg" role="group" aria-label="Sort stories">
+    <button type="button" data-s="v" aria-pressed="true">Most read</button><button type="button" data-s="l" aria-pressed="false">Most loved</button><button type="button" data-s="new" aria-pressed="false">Newest</button><button type="button" data-s="old" aria-pressed="false">From the first letter</button><button type="button" data-s="rand" aria-pressed="false">Shuffle</button>
+  </div>
+  <div class="flt">
+    <select id="state" aria-label="Find your state"><option value="">Find your state</option></select>
+    <select id="kind" aria-label="Kind of story"></select>
+    <input id="q" type="search" placeholder="Search a word" aria-label="Search stories">
+  </div>
+  <div class="status" id="status" aria-live="polite"></div>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:26px}
+.card{background:var(--pan);border:1px solid var(--hair);border-radius:10px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 22px 44px rgba(0,0,0,.45)}
+.cov{aspect-ratio:16/9;position:relative;overflow:hidden;display:grid;place-items:center;background:var(--pan2)}
+.cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cov .sunr{position:absolute;width:74px;height:74px;border-radius:50%;bottom:calc(26% - 37px);background:radial-gradient(circle,#fff3cf 0,#ffd27a 45%,rgba(255,210,122,0) 70%)}
+.cov .land{position:absolute;inset:auto 0 0 0;height:26%;background:linear-gradient(#0b1228cc,#0b1228)}
+.cov .no{position:relative;font:700 clamp(44px,6vw,58px)/1 "Cormorant Garamond",Georgia,serif;color:var(--cream);text-shadow:0 2px 18px rgba(0,0,0,.45);margin-top:-8%}
+.cov .no small{display:block;font:italic 500 17px "Cormorant Garamond",Georgia,serif;text-align:center;color:#f7e4b8}
+.cov .rk,.cov .ok{position:absolute;top:12px;border-radius:99px;font-weight:600;font-size:12.5px;padding:4px 11px;line-height:1.3}
+.cov .rk{left:12px;background:var(--gold);color:#1a1405}.cov .ok{right:12px;background:rgba(13,22,48,.75);color:var(--cream);border:1px solid var(--hair)}
+.cb{padding:18px 20px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cb .k{color:var(--gold);font-size:13px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card h3{font-size:26px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ms{margin-top:auto;padding-top:12px;border-top:1px solid rgba(226,184,102,.16);display:flex;gap:4px 16px;flex-wrap:wrap;font-size:13.5px;color:var(--soft)}
+.ms span{white-space:nowrap}.ms b{color:var(--cream);font-weight:600}
+.promo{grid-column:1/-1;border:1px solid var(--gold);border-radius:10px;padding:20px 24px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;background:linear-gradient(100deg,#1b2a55,#3a2f5e 55%,#7a4a52);text-decoration:none;color:var(--cream)}
+.promo img{width:78px;border-radius:2px 5px 5px 2px;box-shadow:0 10px 22px rgba(0,0,0,.5)}
+.promo h3{font-size:28px}.promo p{margin:4px 0 0;font:400 18px "EB Garamond",Georgia,serif;color:#e9dcc0}
+.promo.c{grid-template-columns:minmax(0,1fr) auto;background:var(--pan)}
+@media(max-width:640px){.promo{grid-template-columns:auto minmax(0,1fr)}.promo .btn{grid-column:1/-1}.promo.c{grid-template-columns:minmax(0,1fr)}}
+.empty{grid-column:1/-1;text-align:center;padding:40px 0;color:var(--soft);font:400 19px "EB Garamond",Georgia,serif}
+.more{display:flex;justify-content:center;margin:36px 0 10px}
+</style>
+  <div class="grid" id="grid"><p class="empty" id="loading">Opening the library…</p></div>
+  <div class="more"><button class="btn" id="moreB" type="button" hidden>Show more letters</button></div>
+</div></main>
+
+<style>
+.book{margin-top:64px;padding:clamp(40px,7vw,90px) 0;background:linear-gradient(180deg,#101b3d 0,#2c2857 45%,#8a4f55 82%,#e79a5a 100%)}
+.book .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.book img{border-radius:4px 10px 10px 4px;box-shadow:0 34px 70px rgba(0,0,0,.6)}
+.book .ps{font:600 15px Inter,sans-serif;color:var(--gold);margin:0 0 12px}
+.book h2{font-size:clamp(36px,5vw,58px)}
+.book .copy{font:400 20px/1.55 "EB Garamond",Georgia,serif;max-width:54ch}
+.book .copy p{margin:14px 0 0}
+.book .copy i{color:#f7e4b8}
+.fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px;margin-top:26px;max-width:600px}
+.fmt a{display:block;border:1px solid var(--cream);border-radius:8px;padding:12px 16px;color:var(--cream);text-decoration:none;background:rgba(13,22,48,.45);transition:background .2s}
+.fmt a:first-child{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.fmt a:hover{background:rgba(13,22,48,.8)}.fmt a:first-child:hover{background:#efcb84}
+.fmt b{display:block;font:700 26px/1.1 "Cormorant Garamond",Georgia,serif;white-space:nowrap}
+.fmt small{font-size:13px}
+.book .also{margin-top:16px;font-size:14px;color:#f1e4c6}
+.book .also a{color:#fff}
+@media(max-width:760px){.book .wrap{grid-template-columns:minmax(0,1fr)}.book img{max-width:230px;margin-inline:auto}}
+.end{padding:clamp(36px,6vw,70px) 0 20px}
+.end .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px}
+.box{border:1px solid var(--hair);border-radius:10px;padding:28px;background:var(--pan)}
+.box h2{font-size:32px}.box p{margin:10px 0 18px;font:400 19px/1.55 "EB Garamond",Georgia,serif;color:#e4dccb}
+.fine{font-size:13.5px!important;color:var(--soft)!important;font-family:Inter,sans-serif!important;margin:16px 0 0!important}
+footer{text-align:center;padding:30px 16px 44px;font-size:14px;color:var(--soft)}
+footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgia,serif}
+</style>
+<section class="book" id="book"><div class="wrap">
+  <img src="book.jpg" alt="Book cover: Tell the Corn to Wait. Letters to America from a Japanese man who had never been there. By Samurai Shiba." width="640" height="959" loading="lazy">
+  <div>
+    <p class="ps">The book · Kindle, paperback and large print</p>
+    <h2>P.S. Tell the boy to come see the corn.</h2>
+    <div class="copy">
+      <p>In 1998, a thirteen-year-old boy in a Japanese fishing town wrote a thank-you note to the Iowa farmer hosting his sister. The farmer wrote back. Pencil. All capitals. And every Christmas for the next twenty-eight years, his card ended with the same P.S.</p>
+      <p>The boy never went. When the farmer died in 2026, the boy finally answered him. In public. To all of America.</p>
+      <p><i>Thirty of the letters you loved, each with an afterword that never ran on X, and six new stories found only in the book.</i></p>
+    </div>
+    <div class="fmt">
+      <a href="https://www.amazon.com/dp/B0HSLYBW69"><b>Paperback</b><small>$14.99 on Amazon</small></a>
+      <a href="https://www.amazon.com/dp/B0HSLXB54V"><b>Kindle</b><small>$4.99 · send as a gift</small></a>
+      <a href="https://www.amazon.com/dp/B0HT5Y56JX"><b>Large Print</b><small>$16.99 · 16 pt type</small></a>
+    </div>
+    <p class="also"><a href="https://www.amazon.com/author/samuraishiba">Samurai Shiba's author page on Amazon</a></p>
+  </div>
+</div></section>
+<section class="end" id="about"><div class="wrap">
+  <div class="box"><h2>Leave a can of coffee</h2><p>In Japan, when we're worried about you, we leave a can of coffee on your desk. Every letter here is free. If one made your morning, you can leave one on mine.</p><a class="btn gold" href="https://ko-fi.com/samuraishiba">Buy a coffee on Ko-fi</a></div>
+  <div class="box"><h2>Who writes these?</h2><p>A Japanese guy who loves America. New letters go out on X every day, and the ones you love most are added to this library.</p><a class="btn" href="https://x.com/SamuraiShibaJP">Follow @SamuraiShibaJP</a><p class="fine">Stories inspired by real moments. Details changed.</p></div>
+</div></section>
+<footer><div class="rule">Sent from Japan, with love</div>© 2026 Samurai Shiba · <a href="#top">Back to top</a></footer>
+
+<style>
+.dlg{position:fixed;inset:0;z-index:20;background:rgba(5,9,22,.82);display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:24px 12px}
+.dlg.on{display:flex}
+.sheet{width:min(720px,100%);background:#fbf5e6;color:var(--ink);border-radius:8px;margin:auto 0;position:relative;box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.bar{position:sticky;top:0;z-index:2;height:4px;background:#e6dcc3;border-radius:8px 8px 0 0;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#b8862b}
+.sheet .x{position:absolute;right:12px;top:16px;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid #b8a67c;background:#fbf5e6;color:var(--ink);font-size:18px;cursor:pointer}
+.sin{padding:clamp(24px,6vw,64px)}
+.sin .pic{border-radius:6px;overflow:hidden;margin-bottom:26px}
+.meta{font-size:14px;color:#6b5f45;margin:0 50px 14px 0}
+.meta b{color:#8a6416;font:italic 500 20px "Cormorant Garamond",Georgia,serif;margin-right:6px}
+.sin h2{font-size:clamp(32px,5vw,46px);color:#141a2e;margin-bottom:24px}
+.body{font:400 20px/1.72 "EB Garamond",Georgia,serif;color:#23283a}
+.body p{margin:0 0 1em}
+.by{display:flex;gap:12px;align-items:center;margin-top:28px;font:italic 500 21px "Cormorant Garamond",Georgia,serif;color:#141a2e}
+.by img{width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 2px #b8862b}
+.after{border-top:1px solid #dccfae;margin-top:26px;padding-top:22px;display:grid;gap:18px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.sheet .btn{border-color:#8a6416;color:#5c430d}.sheet .btn:hover{background:#f1e6c8}
+.nx{display:grid;gap:4px;border:0;border-radius:8px;cursor:pointer;background:#141d3d;color:var(--cream);padding:20px 22px;text-align:left;width:100%}
+.nx:hover{background:#1c2955}
+.nx small{color:var(--gold);font-weight:600;font-size:13px}.nx b{font:700 26px/1.12 "Cormorant Garamond",Georgia,serif}
+.rel{display:grid;gap:2px}.rel h3{font-size:22px;color:#141a2e;margin-bottom:6px}
+.rel button{text-align:left;border:0;border-bottom:1px solid #e3d8ba;background:none;padding:12px 2px;font:400 19px/1.3 "EB Garamond",Georgia,serif;color:#23283a;cursor:pointer;min-height:44px}
+.rel button:hover{color:#8a6416}.rel button span{color:#8b7f63;font:400 13px Inter,sans-serif;white-space:nowrap}
+.plug{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;background:#141d3d;color:var(--cream);border-radius:8px;padding:14px 18px;text-decoration:none;font:400 18px/1.4 "EB Garamond",Georgia,serif}
+.plug img{border-radius:2px 4px 4px 2px}.plug b{color:var(--gold);font-weight:600}
+.nav2{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
+</style>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="rdT">
+  <article class="sheet">
+    <div class="bar"><i id="barI"></i></div>
+    <button class="x" id="closeB" type="button" aria-label="Close story">✕</button>
+    <div class="sin">
+      <div class="pic" id="rdC" hidden></div>
+      <p class="meta" id="rdM"></p>
+      <h2 id="rdT"></h2>
+      <div class="body" id="rdX"></div>
+      <div class="by"><img src="icon.jpg" alt="" width="48" height="48"><span>Samurai Shiba, from Japan</span></div>
+      <div class="after">
+        <button class="nx" id="nxB" type="button"><small>Up next</small><b id="nxT"></b></button>
+        <div class="acts"><button class="btn" id="favB" type="button" aria-pressed="false">♡ Keep this letter</button><button class="btn" id="copyB" type="button">Copy link</button><a class="btn" id="rdL" href="#">Read the replies on X</a></div>
+        <div class="rel" id="rel"></div>
+        <a class="plug" href="#book" id="plugB"><img src="book-s.jpg" alt="" width="64" height="96"><span>Loved this one? Thirty letters like it are in <b>Tell the Corn to Wait</b>, each with a new afterword.</span></a>
+        <div class="nav2"><button class="btn" id="prevB" type="button">← Back</button><button class="btn" id="rndB" type="button">Pick one for me</button><button class="btn" id="allB" type="button">All letters</button></div>
+      </div>
+    </div>
+  </article>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KINDS={all:'All kinds of letters',mirror:'America, seen from Japan',here:'Americans in Japan',over:'Japanese in America',service:'History & heroes',laughs:'Laughs',saved:'Letters I kept'};
+const SKY={mirror:['#13224a','#5b4a8a','#f0a35e'],here:['#1a1f4d','#7a4a86','#f28b66'],over:['#0f2c4a','#3f6a8f','#f2b56b'],service:['#22183f','#6b3a5e','#e98a5a'],laughs:['#16324a','#4c7a86','#f6c26b']};
+const RANKS=[[293,'Keeper of the Corn'],[150,'Honorary Samurai'],[50,'Family'],[10,'Regular'],[1,'Neighbor']];
+const IOWA_ID='2125711377289625644';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmtD=d=>{const [y,m,dd]=d.slice(0,10).split('-');return MON[+m-1]+' '+(+dd)+', '+y};
+const k=n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,'')+'M':n>=1e3?(n/1e3).toFixed(n>=1e4?0:1).replace(/\.0$/,'')+'K':String(n);
+const store={get(key){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}},set(key,v){try{localStorage.setItem(key,JSON.stringify(v))}catch(e){}}};
+/* a real post image (s.img) replaces the numbered dawn when the data has one */
+const pic=s=>{if(s.img)return `<img src="${esc(s.img)}" alt="" loading="lazy">`;const c=SKY[s.c]||SKY.mirror,x=12+(+s.id.slice(-3))%70;return `<span style="position:absolute;inset:0;background:linear-gradient(${c[0]},${c[1]} 52%,${c[2]} 78%)"></span><span class="sunr" style="left:${x}%"></span><span class="land"></span><span class="no"><small>Letter</small>№ ${s.n}</span>`};
+
+let S=[],byId={},view=[],shown=18,sort='v',cur=null,rank={},trail=[];
+let read=new Set(store.get('ss-read')),fav=new Set(store.get('ss-fav'));
+function compute(){
+  const q=$('q').value.trim().toLowerCase(),st=$('state').value,kd=$('kind').value;
+  view=S.filter(s=>(kd==='all'||(kd==='saved'?fav.has(s.id):s.c===kd))&&(!st||s.st.includes(st))&&(!q||s.x.toLowerCase().includes(q)));
+  if(sort==='new')view.sort((a,b)=>b.d.localeCompare(a.d));else if(sort==='old')view.sort((a,b)=>a.d.localeCompare(b.d));
+  else if(sort==='rand'){for(let i=view.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[view[i],view[j]]=[view[j],view[i]]}}
+  else view.sort((a,b)=>b[sort]-a[sort]);
+}
+const where=s=>s.st.length&&s.st.length<=2?s.st.join(' · '):KINDS[s.c];
+const card=s=>`<article class="card" tabindex="0" role="button" data-id="${esc(s.id)}"><div class="cov">${pic(s)}${rank[s.id]<=10?`<span class="rk">No. ${rank[s.id]} most read</span>`:''}${read.has(s.id)?'<span class="ok">✓ Read</span>':''}</div><div class="cb"><span class="k">${esc(where(s))}</span><h3>${esc(s.t)}</h3><div class="ms"><span><b>${k(s.v)}</b> views</span><span><b>♥ ${k(s.l)}</b></span><span>${s.w} min read</span><span>${esc(fmtD(s.d))}</span></div></div></article>`;
+const PROMO={6:`<a class="promo" href="#book"><img src="book-s.jpg" alt="" width="78" height="117"><div><h3>Want these on your shelf?</h3><p>Tell the Corn to Wait. Thirty letters, each with a new afterword, and six stories found only in the book.</p></div><span class="btn gold">See the book</span></a>`,18:`<a class="promo c" href="https://ko-fi.com/samuraishiba"><div><h3>Enjoying the letters?</h3><p>They're free, and they'll stay free. A can of coffee keeps this samurai writing.</p></div><span class="btn">Leave a coffee</span></a>`};
+function status(){
+  const st=$('state').value,kd=$('kind').value,q=$('q').value.trim(),filtered=st||kd!=='all'||q;
+  const nRead=S.filter(s=>read.has(s.id)).length;
+  let h=filtered?`<span><b>${view.length}</b> ${view.length===1?'letter':'letters'}${st?' that mention '+esc(st):''}</span><button type="button" id="clr">Show all ${S.length}</button>`:'';
+  if(!filtered&&nRead){const r=RANKS.find(a=>nRead>=Math.min(a[0],S.length));h=`<span>You've read <b>${nRead}</b> of ${S.length} letters. Around here, that makes you <b>${esc(r[1])}</b>.</span>`}
+  $('status').innerHTML=h;const c=$('clr');if(c)c.onclick=reset;
+  $('state').classList.toggle('on',!!st);$('kind').classList.toggle('on',kd!=='all');
+}
+function reset(){$('state').value='';$('kind').value='all';$('q').value='';shown=18;render()}
+function render(){
+  compute();
+  $('grid').innerHTML=view.length?view.slice(0,shown).map((s,i)=>(PROMO[i]||'')+card(s)).join(''):`<p class="empty">No letters match that yet. Try another word.</p>`;
+  $('moreB').hidden=shown>=view.length;$('moreB').textContent=`Show more letters (${view.length-Math.min(shown,view.length)} more)`;
+  status();
+}
+function nextOf(s){const list=view.length?view:S;const i=list.findIndex(x=>x.id===s.id);for(let j=1;j<=list.length;j++){const n=list[(i+j)%list.length];if(n.id!==s.id&&!read.has(n.id))return n}return list[(i+1)%list.length]}
+function related(s,skip){const pool=S.filter(x=>x.id!==s.id&&x.id!==skip&&!read.has(x.id));const sc=x=>(x.st.some(t=>s.st.includes(t))?2:0)+(x.c===s.c?1:0);return pool.map(x=>[sc(x),x]).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||b[1].l-a[1].l).slice(0,3).map(a=>a[1])}
+function open(id,push=true,back=false){
+  const s=byId[id];if(!s)return;if(cur&&!back&&cur.id!==id)trail.push(cur.id);cur=s;
+  $('rdC').hidden=!s.img;$('rdC').innerHTML=s.img?`<img src="${esc(s.img)}" alt="">`:'';
+  $('rdT').textContent=s.t;
+  $('rdM').innerHTML=`<b>Letter № ${s.n}</b> ${esc(fmtD(s.d))} · ${k(s.v)} views · ♥ ${k(s.l)} · ${s.w} min read`;
+  const paras=s.x.split(/\n\s*\n/);if(paras[0].split('\n')[0].trim()===s.t)paras[0]=paras[0].split('\n').slice(1).join('\n');
+  $('rdX').innerHTML=paras.filter(p=>p.trim()).map(p=>`<p>${esc(p).replace(/\n/g,'<br>')}</p>`).join('');
+  $('rdL').href='https://x.com/SamuraiShibaJP/status/'+encodeURIComponent(s.id);
+  setFav();
+  read.add(s.id);store.set('ss-read',[...read]);
+  const n=nextOf(s);$('nxB').dataset.id=n.id;$('nxT').textContent=n.t;
+  const rel=related(s,n.id);$('rel').innerHTML=rel.length?`<h3>${s.st.length&&s.st.length<=2?'More from '+esc(s.st[0])+', and letters like this':'More letters like this'}</h3>`+rel.map(x=>`<button type="button" data-id="${esc(x.id)}">${esc(x.t)} <span>♥ ${k(x.l)}</span></button>`).join(''):'';
+  $('prevB').hidden=!trail.length;
+  $('dlg').classList.add('on');$('dlg').scrollTop=0;$('barI').style.width='0';document.body.style.overflow='hidden';
+  if(push&&location.hash!=='#s-'+s.id)location.hash='s-'+s.id;
+}
+function setFav(){const on=cur&&fav.has(cur.id);$('favB').setAttribute('aria-pressed',!!on);$('favB').textContent=on?'♥ Kept':'♡ Keep this letter'}
+function close(){if(!$('dlg').classList.contains('on'))return;$('dlg').classList.remove('on');document.body.style.overflow='';cur=null;trail=[];if(location.hash.startsWith('#s-'))history.replaceState(null,'',location.pathname+location.search);render()}
+const random=()=>{const un=S.filter(s=>!read.has(s.id));const pool=un.length?un:S;const s=pool[Math.floor(Math.random()*pool.length)];if(s)open(s.id)};
+
+$('seg').onclick=e=>{const b=e.target.closest('button');if(!b)return;sort=b.dataset.s;for(const x of $('seg').children)x.setAttribute('aria-pressed',x===b);shown=18;render()};
+for(const id of ['state','kind'])$(id).onchange=()=>{shown=18;render()};
+$('q').oninput=()=>{shown=18;render()};
+$('moreB').onclick=()=>{shown+=18;render()};
+$('grid').onclick=e=>{if(e.target.closest('a'))return;const c=e.target.closest('.card');if(c)open(c.dataset.id)};
+$('grid').onkeydown=e=>{const c=e.target.closest('.card');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(c.dataset.id)}};
+$('closeB').onclick=close;$('allB').onclick=close;$('nxB').onclick=()=>open($('nxB').dataset.id);$('rndB').onclick=random;$('surprise').onclick=random;
+$('prevB').onclick=()=>{const p=trail.pop();if(p)open(p,true,true)};
+$('rel').onclick=e=>{const b=e.target.closest('button');if(b)open(b.dataset.id)};
+$('plugB').onclick=()=>close();
+$('iowa').onclick=()=>open(IOWA_ID);
+$('dlg').onclick=e=>{if(e.target===$('dlg'))close()};
+$('dlg').onscroll=()=>{const d=$('dlg'),m=d.scrollHeight-d.clientHeight;$('barI').style.width=(m>0?Math.min(100,d.scrollTop/m*100):100)+'%'};
+document.addEventListener('keydown',e=>{if(!$('dlg').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')open($('nxB').dataset.id)});
+$('favB').onclick=()=>{if(!cur)return;fav.has(cur.id)?fav.delete(cur.id):fav.add(cur.id);store.set('ss-fav',[...fav]);setFav()};
+$('copyB').onclick=async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]+'#s-'+cur.id);$('copyB').textContent='✓ Copied'}catch(e){$('copyB').textContent='Copy failed'}setTimeout(()=>$('copyB').textContent='Copy link',1600)};
+window.addEventListener('hashchange',()=>{const h=location.hash;if(h.startsWith('#s-'))open(h.slice(3),false);else close()});
+
+function boot(data){
+  S=data;S.forEach(s=>byId[s.id]=s);$('nS').textContent=S.length;
+  [...S].sort((a,b)=>b.v-a.v).forEach((s,i)=>rank[s.id]=i+1);
+  [...S].sort((a,b)=>a.d.localeCompare(b.d)).forEach((s,i)=>s.n=i+1);
+  const cnt={};S.forEach(s=>s.st.forEach(t=>cnt[t]=(cnt[t]||0)+1));
+  $('state').insertAdjacentHTML('beforeend',Object.keys(cnt).sort().map(t=>`<option value="${esc(t)}">${esc(t)} (${cnt[t]})</option>`).join(''));
+  $('kind').innerHTML=Object.entries(KINDS).map(([key,lab])=>`<option value="${key}">${esc(lab)}</option>`).join('');
+  const now=new Date(),trip=new Date(2026,11,18),days=Math.round((trip-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+  if(byId[IOWA_ID]&&days>=0){$('iowaN').textContent=days===0?'Today':`${days} day${days===1?'':'s'} to go`;$('iowa').hidden=false}
+  render();
+  if(location.hash.startsWith('#s-'))open(location.hash.slice(3),false);
+}
+(async()=>{
+  try{
+    const r=await fetch('stories.json');if(!r.ok)throw new Error(r.status);
+    const rd=r.body.getReader();const parts=[];let got=0;
+    for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;const L=$('loading');if(L)L.textContent=`Opening the library… ${Math.round(got/1024)} KB`}
+    boot(JSON.parse(await new Blob(parts).text()));
+  }catch(e){$('grid').innerHTML='<p class="empty">The letters didn\'t arrive. Please reload the page.</p>'}
+})();
+}
+</script>
+</body>
+</html>
