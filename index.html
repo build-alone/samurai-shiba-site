@@ -274,7 +274,7 @@ function compute(){
   else if(sort==='rand'){for(let i=view.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[view[i],view[j]]=[view[j],view[i]]}}
   else view.sort((a,b)=>b[sort]-a[sort]);
 }
-const where=s=>s.st.length&&s.st.length<=2?s.st.join(' · '):KINDS[s.c];
+const where=s=>s.ps&&s.ps.length?s.ps.join(' · '):KINDS[s.c];
 const card=s=>`<article class="card" tabindex="0" role="button" data-id="${esc(s.id)}"><div class="cov">${pic(s)}${rank[s.id]<=10?`<span class="rk">No. ${rank[s.id]} most read</span>`:''}${read.has(s.id)?'<span class="ok">✓ Read</span>':''}</div><div class="cb"><span class="k">${esc(where(s))}</span><h3>${esc(s.t)}</h3><div class="ms"><span><b>${k(s.v)}</b> views</span><span><b>♥ ${k(s.l)}</b></span><span>${s.w} min read</span><span>${esc(fmtD(s.d))}</span></div></div></article>`;
 const PROMO={6:`<a class="promo" href="#book"><img src="book-s.jpg" alt="" width="78" height="117"><div><h3>Want these on your shelf?</h3><p>Tell the Corn to Wait. Thirty letters, each with a new afterword, and six stories found only in the book.</p></div><span class="btn gold">See the book</span></a>`,18:`<a class="promo c" href="https://ko-fi.com/samuraishiba"><div><h3>Enjoying the letters?</h3><p>They're free, and they'll stay free. A can of coffee keeps this samurai writing.</p></div><span class="btn">Leave a coffee</span></a>`};
 function status(){
@@ -293,7 +293,7 @@ function render(){
   status();
 }
 function nextOf(s){const list=view.length?view:S;const i=list.findIndex(x=>x.id===s.id);for(let j=1;j<=list.length;j++){const n=list[(i+j)%list.length];if(n.id!==s.id&&!read.has(n.id))return n}return list[(i+1)%list.length]}
-function related(s,skip){const pool=S.filter(x=>x.id!==s.id&&x.id!==skip&&!read.has(x.id));const sc=x=>(x.st.some(t=>s.st.includes(t))?2:0)+(x.c===s.c?1:0);return pool.map(x=>[sc(x),x]).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||b[1].l-a[1].l).slice(0,3).map(a=>a[1])}
+function related(s,skip){const pool=S.filter(x=>x.id!==s.id&&x.id!==skip&&!read.has(x.id));const sp=s.ps||[];const sc=x=>((x.ps||[]).some(t=>sp.includes(t))?2:0)+(x.c===s.c?1:0);return pool.map(x=>[sc(x),x]).filter(a=>a[0]>0).sort((a,b)=>b[0]-a[0]||b[1].l-a[1].l).slice(0,3).map(a=>a[1])}
 function open(id,push=true,back=false){
   const s=byId[id];if(!s)return;if(cur&&!back&&cur.id!==id)trail.push(cur.id);cur=s;
   $('rdC').hidden=!s.img;$('rdC').innerHTML=s.img?`<img src="${esc(s.img)}" alt="">`:'';
@@ -305,7 +305,7 @@ function open(id,push=true,back=false){
   setFav();
   read.add(s.id);store.set('ss-read',[...read]);
   const n=nextOf(s);$('nxB').dataset.id=n.id;$('nxT').textContent=n.t;
-  const rel=related(s,n.id);$('rel').innerHTML=rel.length?`<h3>${s.st.length&&s.st.length<=2?'More from '+esc(s.st[0])+', and letters like this':'More letters like this'}</h3>`+rel.map(x=>`<button type="button" data-id="${esc(x.id)}">${esc(x.t)} <span>♥ ${k(x.l)}</span></button>`).join(''):'';
+  const rel=related(s,n.id);$('rel').innerHTML=rel.length?`<h3>${rel.some(x=>(x.ps||[]).includes((s.ps||[])[0]))?'More from '+esc(s.ps[0])+', and letters like this':'More letters like this'}</h3>`+rel.map(x=>`<button type="button" data-id="${esc(x.id)}">${esc(x.t)} <span>♥ ${k(x.l)}</span></button>`).join(''):'';
   $('prevB').hidden=!trail.length;
   $('dlg').classList.add('on');$('dlg').scrollTop=0;$('barI').style.width='0';document.body.style.overflow='hidden';
   if(push&&location.hash!=='#s-'+s.id)location.hash='s-'+s.id;
