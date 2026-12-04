@@ -254,8 +254,8 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const KINDS={all:'All kinds of letters',mirror:'America, seen from Japan',here:'Americans in Japan',over:'Japanese in America',service:'History & heroes',laughs:'Laughs',saved:'Letters I kept'};
-const SKY={mirror:['#13224a','#5b4a8a','#f0a35e'],here:['#1a1f4d','#7a4a86','#f28b66'],over:['#0f2c4a','#3f6a8f','#f2b56b'],service:['#22183f','#6b3a5e','#e98a5a'],laughs:['#16324a','#4c7a86','#f6c26b']};
+const KINDS={all:'All kinds of letters',voices:'What Japan says about you',here:'Americans in Japan',over:'Japanese in America',service:'History & service',notes:'Two countries, side by side',iowa:'The Iowa story',saved:'Letters I kept'};
+const SKY={voices:['#13224a','#5b4a8a','#f0a35e'],here:['#1a1f4d','#7a4a86','#f28b66'],over:['#0f2c4a','#3f6a8f','#f2b56b'],service:['#22183f','#6b3a5e','#e98a5a'],notes:['#16324a','#4c7a86','#f6c26b'],iowa:['#101b3d','#4a3a6e','#f5b04f']};
 const RANKS=[[293,'Keeper of the Corn'],[150,'Honorary Samurai'],[50,'Family'],[10,'Regular'],[1,'Neighbor']];
 const IOWA_ID='2125711377289625644';
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -263,7 +263,7 @@ const fmtD=d=>{const [y,m,dd]=d.slice(0,10).split('-');return MON[+m-1]+' '+(+dd
 const k=n=>n>=1e6?(n/1e6).toFixed(1).replace(/\.0$/,'')+'M':n>=1e3?(n/1e3).toFixed(n>=1e4?0:1).replace(/\.0$/,'')+'K':String(n);
 const store={get(key){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}},set(key,v){try{localStorage.setItem(key,JSON.stringify(v))}catch(e){}}};
 /* a real post image (s.img) replaces the numbered dawn when the data has one */
-const pic=s=>{if(s.img)return `<img src="${esc(s.img)}" alt="" loading="lazy">`;const c=SKY[s.c]||SKY.mirror,x=12+(+s.id.slice(-3))%70;return `<span style="position:absolute;inset:0;background:linear-gradient(${c[0]},${c[1]} 52%,${c[2]} 78%)"></span><span class="sunr" style="left:${x}%"></span><span class="land"></span><span class="no"><small>Letter</small>№ ${s.n}</span>`};
+const pic=s=>{if(s.img)return `<img src="${esc(s.img)}" alt="" loading="lazy">`;const c=SKY[s.c]||SKY.voices,x=12+(+s.id.slice(-3))%70;return `<span style="position:absolute;inset:0;background:linear-gradient(${c[0]},${c[1]} 52%,${c[2]} 78%)"></span><span class="sunr" style="left:${x}%"></span><span class="land"></span><span class="no"><small>Letter</small>№ ${s.n}</span>`};
 
 let S=[],byId={},view=[],shown=18,sort='v',cur=null,rank={},trail=[];
 let read=new Set(store.get('ss-read')),fav=new Set(store.get('ss-fav'));
@@ -274,7 +274,7 @@ function compute(){
   else if(sort==='rand'){for(let i=view.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[view[i],view[j]]=[view[j],view[i]]}}
   else view.sort((a,b)=>b[sort]-a[sort]);
 }
-const where=s=>s.ps&&s.ps.length?s.ps.join(' · '):KINDS[s.c];
+const where=s=>s.c==='iowa'?KINDS.iowa:s.ps&&s.ps.length?s.ps.join(' · '):KINDS[s.c];
 const card=s=>`<article class="card" tabindex="0" role="button" data-id="${esc(s.id)}"><div class="cov">${pic(s)}${rank[s.id]<=10?`<span class="rk">No. ${rank[s.id]} most read</span>`:''}${read.has(s.id)?'<span class="ok">✓ Read</span>':''}</div><div class="cb"><span class="k">${esc(where(s))}</span><h3>${esc(s.t)}</h3><div class="ms"><span><b>${k(s.v)}</b> views</span><span><b>♥ ${k(s.l)}</b></span><span>${s.w} min read</span><span>${esc(fmtD(s.d))}</span></div></div></article>`;
 const PROMO={6:`<a class="promo" href="#book"><img src="book-s.jpg" alt="" width="78" height="117"><div><h3>Want these on your shelf?</h3><p>Tell the Corn to Wait. Thirty letters, each with a new afterword, and six stories found only in the book.</p></div><span class="btn gold">See the book</span></a>`,18:`<a class="promo c" href="https://ko-fi.com/samuraishiba"><div><h3>Enjoying the letters?</h3><p>They're free, and they'll stay free. A can of coffee keeps this samurai writing.</p></div><span class="btn">Leave a coffee</span></a>`};
 function status(){
