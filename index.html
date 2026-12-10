@@ -146,9 +146,22 @@ a{color:var(--gold)}
 @media(max-width:640px){.promo{grid-template-columns:auto minmax(0,1fr)}.promo .btn{grid-column:1/-1}.promo.c{grid-template-columns:minmax(0,1fr)}}
 .empty{grid-column:1/-1;text-align:center;padding:40px 0;color:var(--soft);font:400 19px "EB Garamond",Georgia,serif}
 .more{display:flex;justify-content:center;margin:36px 0 10px}
+.subs{margin:44px auto 0;max-width:620px;border-radius:12px;padding:5px;background:linear-gradient(135deg,#f3d595,#a67c2e 40%,#f3d595 70%,#8f6a22);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.subs>div{border-radius:8px;background:radial-gradient(120% 90% at 50% 0,#22336a 0,var(--pan) 55%,var(--bg) 100%);padding:clamp(22px,5vw,38px) clamp(14px,4vw,34px);text-align:center;color:var(--cream)}
+.subs .orn{display:block;color:var(--gold);font:italic 500 16px "Cormorant Garamond",Georgia,serif;letter-spacing:.06em;margin-bottom:8px}
+.subs h2,.subs h3{font:700 clamp(30px,4.4vw,40px)/1.08 "Cormorant Garamond",Georgia,serif;color:var(--cream);margin:0}
+.subs p{margin:10px auto 22px;max-width:40ch;font:400 18px/1.5 "EB Garamond",Georgia,serif;color:#e4dccb}
+.subs iframe{display:block;width:100%;max-width:480px;height:320px;margin:0 auto;border:1px solid #EEE;background:white;border-radius:6px}
+.sheet .subs{margin:0;max-width:none;box-shadow:0 12px 30px rgba(20,29,61,.25)}
 </style>
   <div class="grid" id="grid"><p class="empty" id="loading">Opening the library…</p></div>
   <div class="more"><button class="btn" id="moreB" type="button" hidden>Show more letters</button></div>
+  <section class="subs" aria-labelledby="subsH"><div>
+    <span class="orn">✦ Letters by email ✦</span>
+    <h2 id="subsH">Get the next story first.</h2>
+    <p>New true stories, straight to your inbox. Free. Unsubscribe anytime.</p>
+    <iframe src="https://samuraishibajp.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no" loading="lazy" title="Subscribe to Samurai Shiba on Substack"></iframe>
+  </div></section>
 </div></main>
 
 <style>
@@ -241,6 +254,12 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
       <div class="by"><img src="icon.jpg" alt="" width="48" height="48"><span>Samurai Shiba, from Japan</span></div>
       <div class="after">
         <button class="nx" id="nxB" type="button"><small>Up next</small><b id="nxT"></b></button>
+        <section class="subs" aria-labelledby="subsH2"><div>
+          <span class="orn">✦ Letters by email ✦</span>
+          <h3 id="subsH2">Get the next story first.</h3>
+          <p>New true stories, straight to your inbox. Free. Unsubscribe anytime.</p>
+          <iframe src="https://samuraishibajp.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no" loading="lazy" title="Subscribe to Samurai Shiba on Substack by email"></iframe>
+        </div></section>
         <div class="acts"><button class="btn" id="favB" type="button" aria-pressed="false">♡ Keep this letter</button><button class="btn" id="copyB" type="button">Copy link</button><a class="btn" id="rdL" href="#">Read the replies on X</a></div>
         <div class="rel" id="rel"></div>
         <a class="plug" href="#book" id="plugB"><img src="book-s.jpg" alt="" width="64" height="96"><span>Loved this one? Thirty letters like it are in <b>Tell the Corn to Wait</b>, each with a new afterword.</span></a>
