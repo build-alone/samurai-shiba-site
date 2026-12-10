@@ -153,6 +153,11 @@ a{color:var(--gold)}
 .subs p{margin:10px auto 22px;max-width:40ch;font:400 18px/1.5 "EB Garamond",Georgia,serif;color:#e4dccb}
 .subs iframe{display:block;width:100%;max-width:480px;height:320px;margin:0 auto;border:1px solid #EEE;background:white;border-radius:6px}
 .sheet .subs{margin:0;max-width:none;box-shadow:0 12px 30px rgba(20,29,61,.25)}
+.share{margin:26px auto 0;max-width:620px;border:1px solid var(--hair);border-radius:10px;padding:clamp(20px,4vw,28px) clamp(16px,4vw,30px);text-align:center;background:rgba(21,33,68,.55)}
+.share .orn{display:block;color:var(--gold);font:italic 500 15px "Cormorant Garamond",Georgia,serif;letter-spacing:.06em;margin-bottom:6px}
+.share h2{font-size:clamp(24px,3.4vw,30px);color:var(--cream)}
+.share p{margin:8px auto 18px;max-width:42ch;font:400 17px/1.5 "EB Garamond",Georgia,serif;color:var(--soft)}
+.share .btn{min-height:42px;font-size:15px;white-space:normal}
 </style>
   <div class="grid" id="grid"><p class="empty" id="loading">Opening the library…</p></div>
   <div class="more"><button class="btn" id="moreB" type="button" hidden>Show more letters</button></div>
@@ -162,6 +167,12 @@ a{color:var(--gold)}
     <p>New true stories, straight to your inbox. Free. Unsubscribe anytime.</p>
     <iframe src="https://samuraishibajp.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no" loading="lazy" title="Subscribe to Samurai Shiba on Substack"></iframe>
   </div></section>
+  <section class="share" aria-labelledby="shareH">
+    <span class="orn">✦ Your stories ✦</span>
+    <h2 id="shareH">Know a kind American?</h2>
+    <p>Tell me what they did. Some stories may be shared here, on X, or in a future book.</p>
+    <a class="btn" href="https://forms.gle/8beFWzwhDJ72hmcf6" target="_blank" rel="noopener">Share your story →</a>
+  </section>
 </div></main>
 
 <style>
@@ -212,7 +223,7 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
   <div class="box"><h2>Leave a can of coffee</h2><p>In Japan, when we're worried about you, we leave a can of coffee on your desk. Every letter here is free. If one made your morning, you can leave one on mine.</p><a class="btn gold" href="https://ko-fi.com/samuraishiba">Buy a coffee on Ko-fi</a></div>
   <div class="box"><h2>Who writes these?</h2><p>A Japanese guy who loves America. New letters go out on X every day, and the ones you love most are added to this library.</p><a class="btn" href="https://x.com/SamuraiShibaJP">Follow @SamuraiShibaJP</a><p class="fine">Stories inspired by real moments. Details changed.</p></div>
 </div></section>
-<footer><div class="rule">Sent from Japan, with love</div>© 2026 Samurai Shiba · <a href="#top">Back to top</a></footer>
+<footer><div class="rule">Sent from Japan, with love</div>© 2026 Samurai Shiba · <a href="https://forms.gle/8beFWzwhDJ72hmcf6" target="_blank" rel="noopener">Share a story</a> · <a href="#top">Back to top</a></footer>
 
 <style>
 .dlg{position:fixed;inset:0;z-index:20;background:rgba(5,9,22,.82);display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:24px 12px}
