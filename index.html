@@ -184,10 +184,10 @@ a{color:var(--gold)}
 .book .copy{font:400 20px/1.55 "EB Garamond",Georgia,serif;max-width:54ch}
 .book .copy p{margin:14px 0 0}
 .book .copy i{color:#f7e4b8}
-.fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px;margin-top:26px;max-width:600px}
+.fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px;margin-top:26px;max-width:470px}
 .fmt a{display:block;border:1px solid var(--cream);border-radius:8px;padding:12px 16px;color:var(--cream);text-decoration:none;background:rgba(13,22,48,.45);transition:background .2s}
-.fmt a:first-child{background:var(--gold);border-color:var(--gold);color:#1a1405}
-.fmt a:hover{background:rgba(13,22,48,.8)}.fmt a:first-child:hover{background:#efcb84}
+.fmt a.main{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.fmt a:hover{background:rgba(13,22,48,.8)}.fmt a.main:hover{background:#efcb84}
 .fmt b{display:block;font:700 26px/1.1 "Cormorant Garamond",Georgia,serif;white-space:nowrap}
 .fmt small{font-size:13px}
 .book .also{margin-top:16px;font-size:14px;color:#f1e4c6}
@@ -204,7 +204,7 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
 <section class="book" id="book"><div class="wrap">
   <img src="book.jpg" alt="Book cover: Tell the Corn to Wait. Letters to America from a Japanese man who had never been there. By Samurai Shiba." width="640" height="959" loading="lazy">
   <div>
-    <p class="ps">The book · Kindle, paperback and large print</p>
+    <p class="ps">The book · Kindle, paperback, hardcover and large print</p>
     <h2>P.S. Tell the boy to come see the corn.</h2>
     <div class="copy">
       <p>In 1998, a thirteen-year-old boy in a Japanese fishing town wrote a thank-you note to the Iowa farmer hosting his sister. The farmer wrote back. Pencil. All capitals. And every Christmas for the next twenty-eight years, his card ended with the same P.S.</p>
@@ -212,8 +212,9 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
       <p><i>Thirty of the letters you loved, each with an afterword that never ran on X, and six new stories found only in the book.</i></p>
     </div>
     <div class="fmt">
-      <a href="https://www.amazon.com/dp/B0HSLYBW69"><b>Paperback</b><small>$14.99 on Amazon</small></a>
       <a href="https://www.amazon.com/dp/B0HSLXB54V"><b>Kindle</b><small>$4.99 · send as a gift</small></a>
+      <a class="main" href="https://www.amazon.com/dp/B0HSLYBW69"><b>Paperback</b><small>$14.99 on Amazon</small></a>
+      <a href="https://www.amazon.com/dp/B0HVJ9VFV1" target="_blank" rel="noopener"><b>Hardcover</b><small>$24.99 · Gift edition</small></a>
       <a href="https://www.amazon.com/dp/B0HT5Y56JX"><b>Large Print</b><small>$16.99 · 16 pt type</small></a>
     </div>
     <p class="also"><a href="https://www.amazon.com/author/samuraishiba">Samurai Shiba's author page on Amazon</a></p>
