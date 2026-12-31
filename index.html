@@ -51,7 +51,7 @@ a{color:var(--gold)}
   <a class="l" href="#stories">Stories</a>
   <a class="l" href="https://ko-fi.com/samuraishiba">Coffee</a>
   <a class="l" href="https://x.com/SamuraiShibaJP">Follow on X</a>
-  <a class="btn gold" href="#book">The Book</a>
+  <a class="btn gold" href="#book">The Books</a>
 </div></header>
 
 <style>
@@ -151,6 +151,7 @@ a{color:var(--gold)}
 .promo img{width:78px;border-radius:2px 5px 5px 2px;box-shadow:0 10px 22px rgba(0,0,0,.5)}
 .promo h3{font-size:28px}.promo p{margin:4px 0 0;font:400 18px "EB Garamond",Georgia,serif;color:#e9dcc0}
 .promo .duo{display:flex;gap:12px;align-items:flex-end}.promo .duo img:first-child{width:124px}.promo .duo img+img{width:86px}
+.promo .buy{display:grid;gap:12px}
 .promo .tag+h3{margin-top:8px}.promo .one{margin-top:12px;padding-top:12px;border-top:1px solid var(--hair);font-size:16.5px}.promo .one b{color:var(--cream);font-weight:600}.promo .one .tag{margin-right:8px}
 .promo.c{grid-template-columns:minmax(0,1fr) auto;background:var(--pan)}
 @media(max-width:640px){.promo{grid-template-columns:minmax(0,1fr)}.promo .duo{justify-content:center}.promo.c{grid-template-columns:minmax(0,1fr)}}
@@ -206,9 +207,10 @@ a{color:var(--gold)}
 .fmt small{font-size:13px}
 .fmt.big{grid-template-columns:repeat(3,minmax(0,1fr));max-width:560px}
 .fmt.big a{display:grid;align-content:center;text-align:center;padding:12px 8px}.fmt.big a.main{grid-column:1/-1;min-height:68px}.fmt.big a.main b{font-size:32px}
+@media(max-width:1000px){.fmt.big{grid-template-columns:minmax(0,1fr)}.fmt.big a:not(.main){display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px}}
 .book .note .also{margin-top:10px;font:400 14px/1.5 Inter,sans-serif;font-size:14px;color:#f1e4c6}
 .book .also a{color:#fff}
-@media(max-width:760px){.book .wrap{grid-template-areas:"c2 c1" "t2 t2" "t1 t1" "n n";gap:26px 18px}.book .t1{border-top:1px solid var(--hair);padding-top:26px}.fmt.big b{font-size:21px}}
+@media(max-width:760px){.book .wrap{grid-template-areas:"c2 c1" "t2 t2" "t1 t1" "n n";gap:26px 18px}.book .t1{border-top:1px solid var(--hair);padding-top:26px}}
 .end{padding:clamp(36px,6vw,70px) 0 20px}
 .end .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px}
 .box{border:1px solid var(--hair);border-radius:10px;padding:28px;background:var(--pan)}
@@ -226,10 +228,10 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
     <p class="st">Nine Days in America with a Japanese Man Who Finally Went</p>
     <p class="copy">He said "next year" for twenty-eight years. Then he went. Nine days and a Christmas on a farm in Iowa. More than half of it has never appeared anywhere else.</p>
     <div class="fmt big">
-      <a class="main" href="https://www.amazon.com/dp/B0HYHTQJ4B" target="_blank" rel="noopener"><b>Paperback</b></a>
-      <a href="https://www.amazon.com/dp/B0HYJNL3CR" target="_blank" rel="noopener"><b>Hardcover</b> <small>(Gift edition)</small></a>
-      <a href="https://www.amazon.com/dp/B0HYJ7ZV11" target="_blank" rel="noopener"><b>Large Print</b></a>
-      <a href="https://www.amazon.com/dp/B0HYJ3GQPK" target="_blank" rel="noopener"><b>Kindle</b></a>
+      <a class="main" href="https://www.amazon.com/dp/B0HYHTQJ4B" target="_blank" rel="noopener"><b>Paperback</b><small>$14.99 on Amazon</small></a>
+      <a href="https://www.amazon.com/dp/B0HYJNL3CR" target="_blank" rel="noopener"><b>Hardcover</b><small>$24.99 · Gift edition</small></a>
+      <a href="https://www.amazon.com/dp/B0HYJ7ZV11" target="_blank" rel="noopener"><b>Large Print</b><small>$16.99 · 16 pt type</small></a>
+      <a href="https://www.amazon.com/dp/B0HYJ3GQPK" target="_blank" rel="noopener"><b>Kindle</b><small>$4.99 · send as a gift</small></a>
     </div>
   </div>
   <div class="t1">
@@ -238,10 +240,10 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
     <p class="st">Letters to America from a Japanese Man Who Had Never Been There</p>
     <p class="copy">Where it starts. Twenty-eight years of "next year," and the letters he finally wrote.</p>
     <div class="fmt">
-      <a href="https://www.amazon.com/dp/B0HSLXB54V"><b>Kindle</b><small>$4.99 · send as a gift</small></a>
       <a class="main" href="https://www.amazon.com/dp/B0HSLYBW69"><b>Paperback</b><small>$14.99 on Amazon</small></a>
       <a href="https://www.amazon.com/dp/B0HVJ9VFV1" target="_blank" rel="noopener"><b>Hardcover</b><small>$24.99 · Gift edition</small></a>
       <a href="https://www.amazon.com/dp/B0HT5Y56JX"><b>Large Print</b><small>$16.99 · 16 pt type</small></a>
+      <a href="https://www.amazon.com/dp/B0HSLXB54V"><b>Kindle</b><small>$4.99 · send as a gift</small></a>
     </div>
   </div>
   <div class="note">
@@ -283,6 +285,7 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
 .plug .duo{display:flex;gap:10px;align-items:flex-end}.plug img{border-radius:2px 4px 4px 2px}.plug .duo img:first-child{width:124px}.plug .duo img+img{width:84px}
 .plug b{display:block;color:var(--cream);font:700 30px/1.1 "Cormorant Garamond",Georgia,serif;margin:7px 0 4px}
 .plug .one{display:block;margin-top:12px;padding-top:12px;border-top:1px solid var(--hair);font-size:16.5px}.plug .one b{font-size:21px}
+.plug .buy{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.plug .btn{border-color:var(--gold);color:var(--gold);font-family:Inter,system-ui,sans-serif;font-size:16px}.plug .btn:hover{background:rgba(226,184,102,.12)}.plug .btn.gold{color:#1a1405}.plug .btn.gold:hover{background:#efcb84}
 .plug .new1{grid-column:1/-1;border-top:1px solid var(--hair);padding-top:14px;font-size:17px;color:#f7e4b8}
 @media(max-width:640px){.plug{grid-template-columns:minmax(0,1fr)}.plug .duo{justify-content:center}}
 .nav2{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between}
@@ -307,11 +310,12 @@ footer .rule{margin-bottom:16px;font:italic 500 20px "Cormorant Garamond",Georgi
         </div></section>
         <div class="acts"><button class="btn" id="favB" type="button" aria-pressed="false">♡ Keep this letter</button><button class="btn" id="copyB" type="button">Copy link</button><a class="btn" id="rdL" href="#">Read the replies on X</a></div>
         <div class="rel" id="rel"></div>
-        <a class="plug" href="#book" id="plugB">
-          <span class="duo"><img src="book2-s.jpg" alt="" width="124" height="186"><img src="book-s.jpg" alt="" width="84" height="126"></span>
+        <div class="plug">
+          <a class="duo" href="#book" id="plugB"><img src="book2-s.jpg" alt="The Corn Waited" width="124" height="186"><img src="book-s.jpg" alt="Tell the Corn to Wait" width="84" height="126"></a>
           <span><span class="tag new">NEW · Book 2</span><b>The Corn Waited</b>He said "next year" for twenty-eight years. Then he went. Nine days and a Christmas on a farm in Iowa. More than half of it has never appeared anywhere else.<span class="one"><span class="tag">Book 1</span><b>Tell the Corn to Wait</b>Where it starts. Twenty-eight years of "next year," and the letters he finally wrote.</span></span>
           <span class="new1">New here? Start with Tell the Corn to Wait. It ends with a suitcase on a bedroom floor. The Corn Waited begins on the plane.</span>
-        </a>
+          <div class="buy"><a class="btn gold" href="https://www.amazon.com/dp/B0HYHTQJ4B" target="_blank" rel="noopener">Get The Corn Waited</a><a class="btn" href="https://www.amazon.com/dp/B0HSLYBW69" target="_blank" rel="noopener">Start with Book 1</a></div>
+        </div>
         <div class="nav2"><button class="btn" id="prevB" type="button">← Back</button><button class="btn" id="rndB" type="button">Pick one for me</button><button class="btn" id="allB" type="button">All letters</button></div>
       </div>
     </div>
@@ -344,7 +348,7 @@ function compute(){
 }
 const where=s=>s.c==='iowa'?KINDS.iowa:s.ps&&s.ps.length?s.ps.join(' · '):KINDS[s.c];
 const card=s=>`<article class="card" tabindex="0" role="button" data-id="${esc(s.id)}"><div class="cov">${pic(s)}${rank[s.id]<=10?`<span class="rk">No. ${rank[s.id]} most read</span>`:''}${read.has(s.id)?'<span class="ok">✓ Read</span>':''}</div><div class="cb"><span class="k">${esc(where(s))}</span><h3>${esc(s.t)}</h3><div class="ms"><span><b>${k(s.v)}</b> views</span><span><b>♥ ${k(s.l)}</b></span><span>${s.w} min read</span><span>${esc(fmtD(s.d))}</span></div></div></article>`;
-const PROMO={6:`<a class="promo" href="#book"><div class="duo"><img src="book2-s.jpg" alt="" width="124" height="186"><img src="book-s.jpg" alt="" width="86" height="129"></div><div><span class="tag new">NEW · Book 2</span><h3>The Corn Waited</h3><p>He said "next year" for twenty-eight years. Then he went. Nine days and a Christmas on a farm in Iowa. More than half of it has never appeared anywhere else.</p><p class="one"><span class="tag">Book 1</span><b>Tell the Corn to Wait</b><br>Where it starts. Twenty-eight years of "next year," and the letters he finally wrote.</p></div><span class="btn gold">See the book</span></a>`,18:`<a class="promo c" href="https://ko-fi.com/samuraishiba"><div><h3>Enjoying the letters?</h3><p>They're free, and they'll stay free. A can of coffee keeps this samurai writing.</p></div><span class="btn">Leave a coffee</span></a>`};
+const PROMO={6:`<div class="promo"><a class="duo" href="#book"><img src="book2-s.jpg" alt="The Corn Waited" width="124" height="186"><img src="book-s.jpg" alt="Tell the Corn to Wait" width="86" height="129"></a><div><span class="tag new">NEW · Book 2</span><h3>The Corn Waited</h3><p>He said "next year" for twenty-eight years. Then he went. Nine days and a Christmas on a farm in Iowa. More than half of it has never appeared anywhere else.</p><p class="one"><span class="tag">Book 1</span><b>Tell the Corn to Wait</b><br>Where it starts. Twenty-eight years of "next year," and the letters he finally wrote.</p></div><div class="buy"><a class="btn gold" href="https://www.amazon.com/dp/B0HYHTQJ4B" target="_blank" rel="noopener">Get The Corn Waited</a><a class="btn" href="https://www.amazon.com/dp/B0HSLYBW69" target="_blank" rel="noopener">Start with Book 1</a></div></div>`,18:`<a class="promo c" href="https://ko-fi.com/samuraishiba"><div><h3>Enjoying the letters?</h3><p>They're free, and they'll stay free. A can of coffee keeps this samurai writing.</p></div><span class="btn">Leave a coffee</span></a>`};
 function status(){
   const st=$('state').value,kd=$('kind').value,q=$('q').value.trim(),filtered=st||kd!=='all'||q;
   const nRead=S.filter(s=>read.has(s.id)).length;
